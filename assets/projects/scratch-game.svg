@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" fill="#2C2240"/>
+  
+  <rect x="0" y="0" width="400" height="260" fill="#2C2240"/>
+  <g fill="#F2A65A">
+    <rect x="40" y="200" width="320" height="20" rx="4"/>
+  </g>
+  <g fill="#FF6B5C">
+    <rect x="40" y="160" width="60" height="20"/>
+    <rect x="300" y="100" width="60" height="20"/>
+    <rect x="170" y="130" width="60" height="20"/>
+  </g>
+  <g fill="#3FB9AE">
+    <circle cx="100" cy="185" r="14"/>
+    <rect x="90" y="195" width="20" height="20"/>
+  </g>
+  <g fill="#F2A65A">
+    <polygon points="320,150 335,180 305,180"/>
+  </g>
+  <text x="200" y="50" font-family="Space Grotesk, sans-serif" font-size="22" fill="#FAF6EE" text-anchor="middle" font-weight="700">TEMPLE ADVENTURE</text>
+  <text x="200" y="240" font-family="IBM Plex Mono, monospace" font-size="13" fill="#3FB9AE" text-anchor="middle">SCORE: 240   LIVES: 3</text>
+
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" fill="#E7F4F2"/>
+  
+  <rect x="0" y="180" width="400" height="80" fill="#3FB9AE"/>
+  <g stroke="#1C2D4F" stroke-width="4" fill="none">
+    <line x1="120" y1="180" x2="120" y2="90"/>
+    <line x1="200" y1="180" x2="200" y2="70"/>
+    <line x1="280" y1="180" x2="280" y2="90"/>
+  </g>
+  <g fill="#2C9088">
+    <ellipse cx="120" cy="80" rx="22" ry="14"/>
+    <ellipse cx="200" cy="60" rx="26" ry="16"/>
+    <ellipse cx="280" cy="80" rx="22" ry="14"/>
+  </g>
+  <g fill="#F2A65A">
+    <circle cx="120" cy="185" r="6"/>
+    <circle cx="200" cy="185" r="6"/>
+    <circle cx="280" cy="185" r="6"/>
+  </g>
+  <rect x="40" y="185" width="40" height="40" rx="6" fill="#1C2D4F"/>
+  <text x="60" y="210" font-family="IBM Plex Mono, monospace" font-size="13" fill="#FAF6EE" text-anchor="middle">SOIL</text>
+  <g stroke="#1C2D4F" stroke-width="3">
+    <line x1="80" y1="205" x2="120" y2="180"/>
+    <line x1="80" y1="205" x2="200" y2="170"/>
+    <line x1="80" y1="205" x2="280" y2="180"/>
+  </g>
+
+</svg>

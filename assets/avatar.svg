@@ -1,0 +1,53 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#2C4270"/>
+      <stop offset="100%" stop-color="#16223D"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3FB9AE"/>
+      <stop offset="100%" stop-color="#2C9088"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="200" fill="url(#bgGrad)"/>
+  <!-- stars -->
+  <g fill="#F2A65A" opacity="0.85">
+    <circle cx="60" cy="70" r="3"/>
+    <circle cx="330" cy="60" r="2.5"/>
+    <circle cx="350" cy="150" r="2"/>
+    <circle cx="45" cy="180" r="2"/>
+    <circle cx="80" cy="300" r="2.5"/>
+    <circle cx="320" cy="320" r="3"/>
+    <circle cx="200" cy="40" r="2"/>
+  </g>
+  <!-- orbit ring -->
+  <ellipse cx="200" cy="210" rx="150" ry="60" fill="none" stroke="#F2A65A" stroke-width="2" stroke-dasharray="6 8" opacity="0.5"/>
+  <!-- shoulders / suit -->
+  <path d="M70 400 C70 300 130 270 200 270 C270 270 330 300 330 400 Z" fill="url(#suit)"/>
+  <!-- collar -->
+  <path d="M160 268 L200 310 L240 268 L220 250 L180 250 Z" fill="#FAF6EE"/>
+  <!-- neck -->
+  <rect x="180" y="225" width="40" height="40" fill="#F2C9A0"/>
+  <!-- head -->
+  <circle cx="200" cy="175" r="60" fill="#F2C9A0"/>
+  <!-- hair -->
+  <path d="M140 170 C140 120 260 120 260 170 C260 140 230 120 200 120 C170 120 140 140 140 170 Z" fill="#2A2118"/>
+  <path d="M138 168 C135 185 140 200 150 205 C145 190 145 175 150 165 Z" fill="#2A2118"/>
+  <path d="M262 168 C265 185 260 200 250 205 C255 190 255 175 250 165 Z" fill="#2A2118"/>
+  <!-- glasses -->
+  <g stroke="#16223D" stroke-width="4" fill="none">
+    <circle cx="178" cy="180" r="16"/>
+    <circle cx="222" cy="180" r="16"/>
+    <line x1="194" y1="180" x2="206" y2="180"/>
+  </g>
+  <circle cx="178" cy="180" r="16" fill="#FAF6EE" opacity="0.35"/>
+  <circle cx="222" cy="180" r="16" fill="#FAF6EE" opacity="0.35"/>
+  <!-- smile -->
+  <path d="M185 205 Q200 215 215 205" stroke="#8A4E2C" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- badge: rocket -->
+  <g transform="translate(248,300)">
+    <circle r="26" fill="#F2A65A"/>
+    <path d="M0,-14 C8,-6 8,8 0,16 C-8,8 -8,-6 0,-14 Z" fill="#16223D"/>
+    <circle cx="0" cy="-2" r="3" fill="#F2A65A"/>
+  </g>
+</svg>

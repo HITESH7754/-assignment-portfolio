@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="280" fill="#FFFDF7"/>
+  <rect x="10" y="10" width="380" height="260" fill="none" stroke="#F2A65A" stroke-width="5"/>
+  <rect x="22" y="22" width="356" height="236" fill="none" stroke="#F2A65A" stroke-width="1" stroke-dasharray="2 6"/>
+  <g transform="translate(200,55)">
+    <circle r="22" fill="#F2A65A"/>
+    <path d="M-9,2 L-2,11 L11,-8" stroke="#FFFDF7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="200" y="105" font-family="Space Grotesk, sans-serif" font-size="14" letter-spacing="3" fill="#1C2D4F" text-anchor="middle">CERTIFICATE OF ACHIEVEMENT</text>
+  <text x="200" y="150" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" fill="#1C2D4F" text-anchor="middle">Abacus Club — State Finalist</text>
+  <text x="200" y="178" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#5A6B85" text-anchor="middle">Two Years of Mental-Math Excellence</text>
+  <line x1="120" y1="205" x2="280" y2="205" stroke="#5A6B85" stroke-width="1"/>
+  <text x="200" y="225" font-family="IBM Plex Mono, monospace" font-size="13" fill="#1C2D4F" text-anchor="middle">AARAV SHARMA</text>
+  <text x="200" y="250" font-family="IBM Plex Mono, monospace" font-size="10" fill="#A8B3C4" text-anchor="middle">GEMMA CLUBS · SUNRISE INTERNATIONAL SCHOOL</text>
+</svg>

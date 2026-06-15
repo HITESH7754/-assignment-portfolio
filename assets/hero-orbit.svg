@@ -1,0 +1,27 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2A65A"/>
+      <stop offset="100%" stop-color="#FF6B5C"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#3FB9AE" stroke-width="2" opacity="0.5">
+    <circle cx="300" cy="300" r="260" stroke-dasharray="4 10"/>
+    <circle cx="300" cy="300" r="200" stroke-dasharray="2 14"/>
+  </g>
+  <g transform="translate(300,300) rotate(-35)">
+    <path d="M0,-150 C30,-110 30,40 0,90 C-30,40 -30,-110 0,-150 Z" fill="url(#g1)"/>
+    <path d="M-26,70 L-55,130 L-10,95 Z" fill="#1C2D4F"/>
+    <path d="M26,70 L55,130 L10,95 Z" fill="#1C2D4F"/>
+    <circle cx="0" cy="-60" r="18" fill="#FAF6EE"/>
+    <path d="M-10,90 C-10,115 10,115 10,90 Z" fill="#3FB9AE"/>
+  </g>
+  <g fill="#F2A65A">
+    <circle cx="80" cy="90" r="5"/>
+    <circle cx="520" cy="120" r="4"/>
+    <circle cx="500" cy="470" r="6"/>
+    <circle cx="60" cy="480" r="3"/>
+    <circle cx="120" cy="520" r="4"/>
+    <circle cx="540" cy="320" r="3"/>
+  </g>
+</svg>
